@@ -28,6 +28,12 @@
   --ifm-leading: 1.65;
 }
 
+/* More room between lines, so inline code chips don't crowd the next line */
+.markdown p,
+.markdown li {
+  line-height: 1.85;
+}
+
 /* Code blocks: tighter, monospaced */
 pre code {
   font-size: 0.88rem;
